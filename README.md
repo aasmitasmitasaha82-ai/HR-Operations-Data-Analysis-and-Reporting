@@ -17,3 +17,13 @@ All data is fictional. This is a static Excel demo, not a live HRIS. None of thi
 
 
 
+## Project Screenshots
+
+### HR Dashboard
+![HR Dashboard](HR_Dashboard.png)
+
+### HR Insights
+![HR Insights](HR_Insights.png)
+
+### HR Case Analysis
+![HR Case Analysis](HR_Case_PivotTable.png)
