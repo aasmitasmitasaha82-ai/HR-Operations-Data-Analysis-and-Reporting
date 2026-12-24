@@ -29,8 +29,7 @@ HR_Case_PivotTable.png
 
 ## 🎬 Project Video Walkthrough
 
-In this short video, I walk through my Excel portfolio,
-including the dashboard, PivotTables, key findings,
-and HR Operations insights.
+Watch my narrated introduction to the HR Operations
+Data Analysis and Reporting project.
 
-**[▶ Watch My Project Walkthrough](Voice_PowerPoint_(PPTX).mp4)*
+[▶️ Watch My Project Video](./Voicw%20PowerPoint%20%28PPTX%29.mp4)
